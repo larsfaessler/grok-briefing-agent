@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-briefing-agent"
+version = "0.1.0"
+description = "Turn topics and documents into structured briefs with Grok (xAI API)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Lars Fässler" }]
+keywords = ["grok", "xai", "ai-agent", "research", "briefing", "llm"]
+
+[project.scripts]
+grok-briefing = "grok_briefing.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
